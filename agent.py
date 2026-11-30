@@ -7,7 +7,7 @@ import feedparser
 
 # Configuration
 OLLAMA_URL = "http://localhost:11434/api/chat"
-MODEL = "qwen3.5:9b"
+MODEL = "qwen3.8:27b"
 
 RSS_FEEDS = {
     "Hacker News - AI": "https://hnrss.org/newest?q=AI%20LLM",

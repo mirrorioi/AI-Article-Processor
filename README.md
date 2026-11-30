@@ -16,16 +16,52 @@ digest.
 
 - Python 3
 - [Ollama](https://ollama.com/) running locally
-- The configured Ollama model (default: `qwen3.5:9b`)
+- The configured Ollama model (default: `qwen3.8:27b`)
 - Python packages:
   - `requests`
   - `feedparser`
 
 ## Setup
 
-Create and activate a virtual environment:
+### Windows (PowerShell)
+
+Open Windows Terminal in the project directory and create a virtual environment:
+
+```powershell
+cd "C:\AI\Projects\AI-Article-Processor"
+python -m venv .venv
+.\.venv\Scripts\Activate.ps1
+```
+
+If PowerShell blocks virtual-environment activation, allow locally created
+scripts for the current session:
+
+```powershell
+Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass
+.\.venv\Scripts\Activate.ps1
+```
+
+Install the dependencies:
+
+```powershell
+python -m pip install requests feedparser
+```
+
+Download and run the configured model:
+
+```powershell
+ollama pull qwen3.8:27b
+ollama serve
+```
+
+If Ollama is already running, the `ollama serve` command is not necessary.
+
+### macOS
+
+Open Terminal in the project directory and create a virtual environment:
 
 ```sh
+cd ~/Projects/AI-Article-Processor
 python3 -m venv .venv
 source .venv/bin/activate
 ```
@@ -39,7 +75,7 @@ python -m pip install requests feedparser
 Download and run the configured model:
 
 ```sh
-ollama pull qwen3.5:9b
+ollama pull qwen3.8:27b
 ollama serve
 ```
 
@@ -47,9 +83,23 @@ If Ollama is already running, the `ollama serve` command is not necessary.
 
 ## Usage
 
+### Windows (PowerShell)
+
+Run the agent from the project directory:
+
+```powershell
+Set-Location "C:\AI\Projects\AI-Article-Processor"
+.\.venv\Scripts\Activate.ps1
+python agent.py
+```
+
+### macOS
+
 Run the agent from the project directory:
 
 ```sh
+cd ~/Projects/AI-Article-Processor
+source .venv/bin/activate
 python agent.py
 ```
 
