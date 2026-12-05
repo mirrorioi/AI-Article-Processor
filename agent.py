@@ -171,6 +171,7 @@ WRITE THE REPORT IN CHINESE.
                     "content": prompt
                 }
             ],
+            "options": {"num_ctx": 1_000_000},
             "stream": False,
             "keep_alive": "5m"
         },
