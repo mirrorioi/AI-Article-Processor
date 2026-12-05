@@ -16,7 +16,7 @@ digest.
 
 - Python 3
 - [Ollama](https://ollama.com/) running locally
-- The configured Ollama model (default: `qwen4-isq1:latest`)
+- The configured Ollama model (default: `qwen4-iq1s:latest`)
 - Python packages:
   - `requests`
   - `feedparser`
@@ -50,7 +50,7 @@ python -m pip install requests feedparser
 Download and run the configured model:
 
 ```powershell
-ollama pull qwen4-isq1:latest
+ollama pull qwen4-iq1s:latest
 ollama serve
 ```
 
@@ -75,7 +75,7 @@ python -m pip install requests feedparser
 Download and run the configured model:
 
 ```sh
-ollama pull qwen4-isq1:latest
+ollama pull qwen4-iq1s:latest
 ollama serve
 ```
 
